@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tripadvisor: Over a billion reviews & contributions for Hotels, Attractions, Restaurants, and more</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="navbar">
+      <div class="container nav-content">
+
+        
+        <a href="#" class="logo" aria-label="Tripadvisor">
+          <svg viewBox="0 0 185 38" width="168" height="35" fill="none">
+            
+            <path d="M5 11.5C9.5 8.5 15.5 8.5 20.5 11.5C25.5 8.5 31.5 8.5 36 11.5" stroke="#002B11" stroke-width="2.5" stroke-linecap="round"/>
+            <path d="M4.5 11L7.5 14.5M36.5 11L33.5 14.5" stroke="#002B11" stroke-width="2.5" stroke-linecap="round"/>
+            
+            <circle cx="12.5" cy="20.5" r="7.5" fill="#FFFFFF" stroke="#002B11" stroke-width="2.5"/>
+            <circle cx="12.5" cy="20.5" r="2.8" fill="#002B11"/>
+            
+            <circle cx="28.5" cy="20.5" r="7.5" fill="#FFFFFF" stroke="#002B11" stroke-width="2.5"/>
+            <circle cx="28.5" cy="20.5" r="2.8" fill="#002B11"/>
+            
+            <path d="M18.2 24.5L20.5 28.5L22.8 24.5H18.2Z" fill="#002B11"/>
+            
+            <text x="45" y="27.5" fill="#002B11" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="22.5" letter-spacing="-0.6">Tripadvisor</text>
+          </svg>
+        </a>
+
+        
+        <form class="nav-search" id="navSearch">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#002B11" stroke-width="2.4" stroke-linecap="round">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" placeholder="Search" aria-label="Search Tripadvisor" />
+        </form>
+
+        <div class="nav-right-cluster">
+          <a href="#" class="plan-ai-btn">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#002B11" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              <path d="M12 7.5L13.1 10.9L16.5 12L13.1 13.1L12 16.5L10.9 13.1L7.5 12L10.9 10.9L12 7.5Z" fill="#002B11" stroke="none"/>
+            </svg>
+            <span>Plan with AI</span>
+          </a>
+
+          <nav class="nav-links">
+            <a href="#">Discover</a>
+            <a href="#">Review</a>
+            <a href="#">More</a>
+          </nav>
+
+          <button class="icon-btn" aria-label="Trips">
+            <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="#002B11" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="4" cy="7" r="1" fill="#002B11"></circle>
+              <line x1="8" y1="7" x2="15" y2="7"></line>
+              <circle cx="4" cy="12" r="1" fill="#002B11"></circle>
+              <line x1="8" y1="12" x2="12" y2="12"></line>
+              <circle cx="4" cy="17" r="1" fill="#002B11"></circle>
+              <line x1="8" y1="17" x2="11" y2="17"></line>
+              <path d="M17.5 19.5l-3.2-3a2.2 2.2 0 0 1 3.2-3 2.2 2.2 0 0 1 3.2 3l-3.2 3z"></path>
+            </svg>
+          </button>
+          <button class="currency-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#002B11" stroke-width="1.7">
+              <circle cx="12" cy="12" r="9.5"></circle>
+              <line x1="2.5" y1="12" x2="21.5" y2="12"></line>
+              <path d="M12 2.5a14.5 14.5 0 0 1 3.8 9.5 14.5 14.5 0 0 1-3.8 9.5 14.5 14.5 0 0 1-3.8-9.5 14.5 14.5 0 0 1 3.8-9.5z"></path>
+            </svg>
+            <span class="curr-divider"></span>
+            <span>INR</span>
+          </button>
+
+          <button class="signin-btn">Sign in</button>
+        </div>
+
+      </div>
+    </div>
+
+   
+    <div class="sub-navbar" id="subNavbar">
+      <div class="container sub-nav-content">
+        <a href="#" class="sub-link">Things to Do</a>
+        <a href="#" class="sub-link">Hotels</a>
+        <a href="#" class="sub-link">Restaurants</a>
+        <a href="#" class="sub-link">Forums</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Where to?</h1>
+
+      <form class="search-bar">
+        <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#002B11" stroke-width="2.2" stroke-linecap="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" placeholder="Places to go, things to do, hotels..." />
+        <div class="search-bar-buttons">
+          <button type="button" class="ask-ai-btn">Ask AI</button>
+          <button type="submit" class="search-submit">Search</button>
+        </div>
+      </form>
+    </section>
+
+ 
+    <section class="container" id="promoBannerSection">
+      <div class="emerald-banner">
+        <div class="emerald-banner-media">
+          <img src="./bannerimg.jpeg" alt="Group dining together" />
+          <span class="creator-tag">@alex_c</span>
+        </div>
+        <div class="emerald-banner-content">
+          <h2>Find things to do for everything you're into</h2>
+          <p>Browse 400,000+ experiences and book with us.</p>
+          <button class="forest-pill-btn">Book now</button>
+        </div>
+      </div>
+    </section>
+
+  
+    <section class="container section">
+      <div class="section-header">
+        <h2>Find things to do by interest</h2>
+        <p>Whatever you're into, we've got it</p>
+      </div>
+
+      <div class="interest-grid">
+        <a href="#" class="interest-card">
+          <img src="./outdoors.jpg" alt="Outdoors" />
+          <div class="interest-overlay"><h3>Outdoors</h3></div>
+        </a>
+        <a href="#" class="interest-card">
+          <img src="./food.jpg" alt="Food" />
+          <div class="interest-overlay"><h3>Food</h3></div>
+        </a>
+        <a href="#" class="interest-card">
+          <img src="./culture.jpg" alt="Culture" />
+          <div class="interest-overlay"><h3>Culture</h3></div>
+        </a>
+        <a href="#" class="interest-card">
+          <img src="./water.jpg" alt="Water" />
+          <div class="interest-overlay"><h3>Water</h3></div>
+        </a>
+      </div>
+    </section>
+      
+ 
+    <section class="container section">
+      <div class="section-header">
+        <h2>Explore experiences near Chennai (Madras)</h2>
+        <p>Can't-miss picks near you</p>
+      </div>
+
+      <div class="carousel-wrapper">
+        <div class="exp-grid">
+         
+          <article class="exp-card">
+            <div class="exp-img-wrap">
+              <img src="./best of chennai.jpg" alt="Kapaleeshwarar Temple Chennai" />
+              <button class="heart-btn" aria-label="Save">♡</button>
+            </div>
+            <h3>Best of Chennai Guided Half-Day City Tour in a Car</h3>
+            <div class="rating-row">
+              <span class="score">4.8</span>
+              <div class="bubbles">
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+              </div>
+              <span class="reviews">(136)</span>
+            </div>
+            <p class="price">from <strong>₹4,971</strong> per adult</p>
+          </article>
+
+         
+          <article class="exp-card">
+            <div class="exp-img-wrap">
+              <img src="./mahabalipuram.jpg" alt="Mahabalipuram Stone Carvings" />
+              <button class="heart-btn" aria-label="Save">♡</button>
+            </div>
+            <h3>Mahabalipuram Private Tour with Lunch and Guide from Chennai</h3>
+            <div class="rating-row">
+              <span class="score">4.9</span>
+              <div class="bubbles">
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+              </div>
+              <span class="reviews">(176)</span>
+            </div>
+            <p class="price">from <strong>₹9,665</strong> per adult</p>
+          </article>
+
+          
+          <article class="exp-card">
+            <div class="exp-img-wrap">
+              <img src="./cooking.jpg" alt="Indian Cooking Class" />
+              <button class="heart-btn" aria-label="Save">♡</button>
+            </div>
+            <h3>PRIVATE Chennai Cooking Class in a Local Home in Madras</h3>
+            <div class="rating-row">
+              <span class="score">5.0</span>
+              <div class="bubbles">
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+              </div>
+              <span class="reviews">(28)</span>
+            </div>
+            <p class="price">from <strong>₹4,606</strong> per adult</p>
+          </article>
+
+         
+          <article class="exp-card">
+            <div class="exp-img-wrap">
+              <img src="./mylapore.jpg" alt="Mylapore Walking Tour" />
+              <button class="heart-btn" aria-label="Save">♡</button>
+            </div>
+            <h3>Gods of Mylapore Walking Tour: Journey Through Living Traditions</h3>
+            <div class="rating-row">
+              <span class="score">4.9</span>
+              <div class="bubbles">
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+                <span class="bubble full"></span>
+              </div>
+              <span class="reviews">(207)</span>
+            </div>
+            <p class="price">from <strong>₹2,100</strong> per adult</p>
+          </article>
+        </div>
+
+        <button class="carousel-next-btn" aria-label="Next">→</button>
+      </div>
+    </section>
+
+    
+    <section class="container section">
+      <div class="kiva-banner">
+        <div class="kiva-media">
+          <img src="./Kiva.jpg" alt="Small business entrepreneur" />
+        </div>
+        <div class="kiva-content">
+          <div class="foundation-tag">
+            <span class="mini-owl"></span>
+            <span>Tripadvisor Foundation</span>
+          </div>
+          <h2>Show some love to small businesses</h2>
+          <p>Donate to Kiva.org today to provide loans to local entrepreneurs and the Tripadvisor Foundation will match it, up to $150,000 USD collectively. Terms apply.</p>
+          <button class="forest-pill-btn">Donate now</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="inspiration-band">
+      <div class="container">
+        <div class="section-header">
+          <h2>Inspiration to get you going</h2>
+        </div>
+
+        <div class="carousel-wrapper">
+          <div class="insp-grid">
+            <article class="insp-card">
+              <div class="insp-img-wrap">
+                <img src="./worth pannning.jpg" alt="Geothermal lagoon" />
+                <button class="heart-btn" aria-label="Save">♡</button>
+              </div>
+              <h3>8 geothermal wonders worth planning a trip around</h3>
+            </article>
+
+            <article class="insp-card">
+              <div class="insp-img-wrap">
+                <img src="./12 spots.jpg" alt="Night sky stargazing" />
+                <button class="heart-btn" aria-label="Save">♡</button>
+              </div>
+              <h3>13 stargazing spots you can't miss</h3>
+            </article>
+
+            <article class="insp-card">
+              <div class="insp-img-wrap">
+                <img src="./10 one.jpg" alt="Manatee swimming underwater" />
+                <button class="heart-btn" aria-label="Save">♡</button>
+              </div>
+              <h3>10 one-of-a-kind experiences in Orlando</h3>
+            </article>
+          </div>
+
+          <button class="carousel-next-btn insp-next" aria-label="Next">→</button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="container section">
+      <div class="section-header">
+        <h2>Cook around the world</h2>
+        <p>Take a class and whip up a new favorite dish</p>
+      </div>
+
+      <div class="exp-grid">
+        <article class="exp-card">
+          <div class="exp-img-wrap">
+            <img src="./thai and akha.jpg" alt="Local market tour" />
+            <button class="heart-btn" aria-label="Save">♡</button>
+          </div>
+          <h3>Market Tour & Traditional Cooking Experience</h3>
+          <div class="rating-row">
+            <span class="score">4.9</span>
+            <div class="bubbles">
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+            </div>
+            <span class="reviews">(342)</span>
+          </div>
+          <p class="price">from <strong>₹5,400</strong> per adult</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-img-wrap">
+            <img src="./learn to make.jpg" alt="Handmade pasta class" />
+            <button class="heart-btn" aria-label="Save">♡</button>
+          </div>
+          <h3>Handmade Pasta & Tiramisu Workshop with Wine</h3>
+          <div class="rating-row">
+            <span class="score">5.0</span>
+            <div class="bubbles">
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+            </div>
+            <span class="reviews">(890)</span>
+          </div>
+          <p class="price">from <strong>₹6,850</strong> per adult</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-img-wrap">
+            <img src="./paris cooking.jpg" alt="Small group dining" />
+            <button class="heart-btn" aria-label="Save">♡</button>
+          </div>
+          <h3>Small-Group Farm-to-Table Culinary Class</h3>
+          <div class="rating-row">
+            <span class="score">4.9</span>
+            <div class="bubbles">
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+            </div>
+            <span class="reviews">(415)</span>
+          </div>
+          <p class="price">from <strong>₹7,200</strong> per adult</p>
+        </article>
+
+        <article class="exp-card">
+          <div class="exp-img-wrap">
+            <img src="./flavours.jpg" alt="Authentic regional soup" />
+            <button class="heart-btn" aria-label="Save">♡</button>
+          </div>
+          <h3>Authentic Street Food & Regional Classics Class</h3>
+          <div class="rating-row">
+            <span class="score">4.8</span>
+            <div class="bubbles">
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+              <span class="bubble full"></span>
+            </div>
+            <span class="reviews">(164)</span>
+          </div>
+          <p class="price">from <strong>₹3,900</strong> per adult</p>
+        </article>
+      </div>
+    </section>
+  </main>
+   
+  <footer class="ta-footer">
+    <div class="container">
+      
+      
+      <div class="footer-top">
+    
+        <div class="footer-col">
+          <h4>About Tripadvisor</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Resources and Policies</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Trust &amp; Safety</a></li>
+            <li><a href="#">Contact us</a></li>
+            <li><a href="#">Tripadvisor Technology Blog</a></li>
+          </ul>
+        </div>
+
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#">Things to Do</a></li>
+            <li><a href="#">Hotels</a></li>
+            <li><a href="#">Restaurants</a></li>
+            <li><a href="#">Cruises</a></li>
+            <li><a href="#">Write a review</a></li>
+            <li><a href="#">Add a Place</a></li>
+            <li><a href="#">Join</a></li>
+            <li><a href="#">Travellers' Choice</a></li>
+            <li><a href="#">Help Centre</a></li>
+            <li><a href="#">Travel Stories</a></li>
+          </ul>
+        </div>
+
+      
+        <div class="footer-col">
+          <h4>Do Business With Us</h4>
+          <ul>
+            <li><a href="#">Owners &amp; DMO/CVB</a></li>
+            <li><a href="#">Business Advantage</a></li>
+            <li><a href="#">Sponsored Placements</a></li>
+            <li><a href="#">Advertise with Us</a></li>
+            <li><a href="#">Access our Content API</a></li>
+          </ul>
+
+          <h4 class="footer-sub-heading">Get The App</h4>
+          <ul>
+            <li><a href="#">iPhone App</a></li>
+            <li><a href="#">Android App</a></li>
+          </ul>
+        </div>
+
+        
+        <div class="footer-col footer-col-sites">
+          <h4>Tripadvisor Sites</h4>
+          <p>Book tours and attraction tickets on <a href="#" class="inline-underline">Viator</a></p>
+        </div>
+      </div>
+
+     
+      <div class="footer-bottom">
+        
+        <div class="footer-legal">
+          <div class="footer-legal-header">
+          
+            <svg class="footer-owl" viewBox="0 0 40 40" width="40" height="40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="19" fill="#00EB5B"/>
+              <path d="M8 13.5C11.5 11 16 11 20 13.5C24 11 28.5 11 32 13.5" stroke="#002B11" stroke-width="2.2" stroke-linecap="round"/>
+              <circle cx="13.8" cy="20.5" r="5.5" fill="#FFFFFF" stroke="#002B11" stroke-width="2.2"/>
+              <circle cx="13.8" cy="20.5" r="2.1" fill="#002B11"/>
+              <circle cx="26.2" cy="20.5" r="5.5" fill="#FFFFFF" stroke="#002B11" stroke-width="2.2"/>
+              <circle cx="26.2" cy="20.5" r="2.1" fill="#002B11"/>
+              <path d="M18 24.5L20 28L22 24.5H18Z" fill="#002B11"/>
+            </svg>
+
+            <div class="footer-legal-links-wrap">
+              <p class="copyright">© 2026 Tripadvisor LLC All rights reserved.</p>
+              <div class="legal-links">
+                <a href="#">Terms of Use</a>
+                <a href="#">Privacy and Cookies Statement</a>
+                <a href="#">Cookie consent</a>
+                <a href="#">How the site works</a>
+                <a href="#">Contact us</a>
+                <a href="#">Accessibility Statement</a>
+              </div>
+            </div>
+          </div>
+
+          <p class="regional-note">
+            This is the version of our website addressed to speakers of English in India. If you are a resident of another country or region, please select the appropriate version of Tripadvisor for your country or region in the drop-down menu....
+            <a href="#" class="read-more-link">Read more <span class="chevron-down">⌄</span></a>
+          </p>
+        </div>
+
+        <div class="footer-controls">
+          <div class="footer-select-row">
+            <div class="select-wrap">
+              <select aria-label="Currency">
+                <option value="INR" selected>₹ INR</option>
+                <option value="USD">$ USD</option>
+                <option value="EUR">€ EUR</option>
+                <option value="GBP">£ GBP</option>
+              </select>
+            </div>
+
+            <div class="select-wrap">
+              <select aria-label="Country or Region">
+                <option value="India" selected>India</option>
+                <option value="United States">United States</option>
+                <option value="United Kingdom">United Kingdom</option>
+                <option value="Singapore">Singapore</option>
+              </select>
+            </div>
+          </div>
+
+        
+          <div class="footer-socials">
+            <a href="#" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2C6.48 2 2 6.48 2 12c0 4.25 2.67 7.9 6.44 9.34-.09-.78-.17-1.99.04-2.85.18-.78 1.18-5.01 1.18-5.01s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.34-.24 1 .5 1.81 1.48 1.81 1.78 0 3.14-1.87 3.14-4.58 0-2.39-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.78.75 2.28.08.1.09.19.07.29-.08.31-.25 1-.28 1.14-.04.18-.15.22-.34.13-1.25-.58-2.03-2.41-2.03-3.88 0-3.16 2.3-6.06 6.62-6.06 3.48 0 6.18 2.48 6.18 5.79 0 3.45-2.18 6.23-5.2 6.23-1.01 0-1.97-.53-2.3-1.15l-.62 2.38c-.23.87-.84 1.96-1.25 2.62.94.29 1.94.45 2.98.45 5.52 0 10-4.48 10-10S17.52 2 12 2z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+
+
+</body>
+</html>
+

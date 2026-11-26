@@ -1,0 +1,7 @@
+<h2>Plan With AI</h2>
+            <h3>Discover</h3>
+            <h3>Review</h3>
+            <h3>More</h3>
+            <h3>Menu</h3>
+            <h3>INR</h3>
+            <h3>Sign in</h3>
